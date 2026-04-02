@@ -1,16 +1,76 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+#  Run This Vite + React App
 
-Currently, two official plugins are available:
+Follow these steps to run the project locally.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+##  1. Install Dependencies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Make sure you are inside the project folder, then run:
 
-## Expanding the ESLint configuration
+```bash
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+##  2. Start Development Server
+
+```bash
+npm run dev
+```
+
+---
+
+##  3. Open in Browser
+
+After running the command, you’ll see something like:
+
+```
+http://localhost:5173/
+```
+
+Open it in your browser.
+
+---
+
+##  If Port is Busy
+
+Run with a different port:
+
+```bash
+npm run dev -- --port=3000
+```
+
+---
+
+##  Restart (If Errors Occur)
+
+If you face issues:
+
+```bash
+rm -rf node_modules package-lock.json
+npm install
+npm run dev
+```
+
+---
+
+##  Requirements
+
+* Node.js (v16 or higher recommended)
+* npm (comes with Node)
+
+Check versions:
+
+```bash
+node -v
+npm -v
+```
+
+---
+
+##  That’s It!
+
+Your app should now be running locally 🚀
